@@ -1,0 +1,2 @@
+import { useHobbyverse } from '../context/HobbyverseContext'
+export default function ThemeToggle(){const {theme,setTheme}=useHobbyverse();return <button className="theme-toggle" onClick={()=>setTheme(theme==='light'?'dark':'light')}>{theme==='light'?'☾':'☀'}</button>}

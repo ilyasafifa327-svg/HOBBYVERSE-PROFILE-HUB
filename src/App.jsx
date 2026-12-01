@@ -1,0 +1,13 @@
+import { Routes,Route } from 'react-router-dom'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+import Home from './pages/Home'
+import ExploreCreativity from './pages/ExploreCreativity'
+import Creators from './pages/Creators'
+import CreatorProfile from './pages/CreatorProfile'
+import CreateProfile from './pages/CreateProfileSimple'
+import EditProfile from './pages/EditProfile'
+import ProjectDetails from './pages/ProjectDetails'
+import MyCollections from './pages/MyCollections'
+import Community from './pages/Community'
+export default function App(){return <><Navbar/><Routes><Route path="/" element={<Home/>}/><Route path="/explore" element={<ExploreCreativity/>}/><Route path="/explore/:categoryId" element={<ExploreCreativity/>}/><Route path="/creators" element={<Creators/>}/><Route path="/creator/:id" element={<CreatorProfile/>}/><Route path="/create-profile" element={<CreateProfile/>}/><Route path="/edit-profile/:id" element={<EditProfile/>}/><Route path="/project/:id" element={<ProjectDetails/>}/><Route path="/collections" element={<MyCollections/>}/><Route path="/community" element={<Community/>}/><Route path="*" element={<Home/>}/></Routes><Footer/></>}
